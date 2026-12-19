@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg
+PUBLIC "-//W3C//DTD SVG 1.1//EN"
+       "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg viewBox="219 102 913 556" width="694px" height="454px" xmlns="http://www.w3.org/2000/svg" version="1.1">
+   <line x1="810" y1="306" x2="800" y2="306" style="stroke:#0bf;stroke-width:1;"/>
+   <line x1="644" y1="471" x2="634" y2="471" style="stroke:#0bf;stroke-width:1;"/>
+   <line x1="800" y1="306" x2="644" y2="471" style="stroke:#0bf;stroke-width:1;"/>
+   <line x1="802.5" y1="306" x2="806.03553390593" y2="309.53553390593" style="stroke:#0bf;stroke-width:2;"/>
+   <line x1="802.5" y1="306" x2="806.03553390593" y2="302.46446609407" style="stroke:#0bf;stroke-width:2;"/>
+   <line x1="639" y1="471" x2="642.53553390593" y2="474.53553390593" style="stroke:#0bf;stroke-width:2;"/>
+   <line x1="639" y1="471" x2="642.53553390593" y2="467.46446609407" style="stroke:#0bf;stroke-width:2;"/>
+   <line x1="810" y1="286" x2="800" y2="286" style="stroke:#c00;stroke-width:1;"/>
+   <line x1="687" y1="271" x2="677" y2="271" style="stroke:#c00;stroke-width:1;"/>
+   <line x1="800" y1="286" x2="687" y2="271" style="stroke:#c00;stroke-width:1;"/>
+   <line x1="802.5" y1="286" x2="806.03553390593" y2="289.53553390593" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="802.5" y1="286" x2="806.03553390593" y2="282.46446609407" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="682" y1="271" x2="685.53553390593" y2="274.53553390593" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="682" y1="271" x2="685.53553390593" y2="267.46446609407" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="360" y1="313" x2="370" y2="313" style="stroke:#bbb;stroke-width:1;"/>
+   <line x1="562" y1="471" x2="572" y2="471" style="stroke:#bbb;stroke-width:1;"/>
+   <line x1="370" y1="313" x2="562" y2="471" style="stroke:#bbb;stroke-width:1;"/>
+   <line x1="367.5" y1="313" x2="363.96446609407" y2="316.53553390593" style="stroke:#bbb;stroke-width:2;"/>
+   <line x1="367.5" y1="313" x2="363.96446609407" y2="309.46446609407" style="stroke:#bbb;stroke-width:2;"/>
+   <line x1="567" y1="471" x2="563.46446609407" y2="474.53553390593" style="stroke:#bbb;stroke-width:2;"/>
+   <line x1="567" y1="471" x2="563.46446609407" y2="467.46446609407" style="stroke:#bbb;stroke-width:2;"/>
+   <line x1="360" y1="293" x2="370" y2="293" style="stroke:#c00;stroke-width:1;"/>
+   <line x1="549" y1="271" x2="559" y2="271" style="stroke:#c00;stroke-width:1;"/>
+   <line x1="370" y1="293" x2="549" y2="271" style="stroke:#c00;stroke-width:1;"/>
+   <line x1="367.5" y1="293" x2="363.96446609407" y2="296.53553390593" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="367.5" y1="293" x2="363.96446609407" y2="289.46446609407" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="554" y1="271" x2="550.46446609407" y2="274.53553390593" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="554" y1="271" x2="550.46446609407" y2="267.46446609407" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="559" y1="351" x2="549" y2="351" style="stroke:#0bf;stroke-width:1;"/>
+   <line x1="554" y1="147" x2="564" y2="147" style="stroke:#0bf;stroke-width:1;"/>
+   <line x1="549" y1="351" x2="554" y2="147" style="stroke:#0bf;stroke-width:1;"/>
+   <line x1="551.5" y1="351" x2="555.03553390593" y2="354.53553390593" style="stroke:#0bf;stroke-width:2;"/>
+   <line x1="551.5" y1="351" x2="555.03553390593" y2="347.46446609407" style="stroke:#0bf;stroke-width:2;"/>
+   <line x1="559" y1="147" x2="555.46446609407" y2="150.53553390593" style="stroke:#0bf;stroke-width:2;"/>
+   <line x1="559" y1="147" x2="555.46446609407" y2="143.46446609407" style="stroke:#0bf;stroke-width:2;"/>
+   <rect width="62" height="20" x="572" y="441" style="fill:#007;stroke:black;"/>
+   <text width="62" height="20" x="577" y="455" style="fill:#fff;" font-family="Arial" font-size="16px"> books</text>
+   <rect width="62" height="20" x="572" y="461" style="fill:#aea;stroke:black;"/>
+   <text width="62" height="20" x="577" y="475" style="fill:black;" font-family="Arial" font-size="16px">book_id</text>
+   <rect width="62" height="20" x="572" y="481" style="fill:none;stroke:black;"/>
+   <text width="62" height="20" x="577" y="495" style="fill:black;" font-family="Arial" font-size="16px">title</text>
+   <rect width="62" height="20" x="572" y="501" style="fill:none;stroke:black;"/>
+   <text width="62" height="20" x="577" y="515" style="fill:black;" font-family="Arial" font-size="16px">author</text>
+   <rect width="62" height="20" x="572" y="521" style="fill:none;stroke:black;"/>
+   <text width="62" height="20" x="577" y="535" style="fill:black;" font-family="Arial" font-size="16px">isbn</text>
+   <rect width="88" height="20" x="810" y="236" style="fill:#007;stroke:black;"/>
+   <text width="88" height="20" x="815" y="250" style="fill:#fff;" font-family="Arial" font-size="16px"> loans</text>
+   <rect width="88" height="20" x="810" y="256" style="fill:#aea;stroke:black;"/>
+   <text width="88" height="20" x="815" y="270" style="fill:black;" font-family="Arial" font-size="16px">loan_id</text>
+   <rect width="88" height="20" x="810" y="276" style="fill:none;stroke:black;"/>
+   <text width="88" height="20" x="815" y="290" style="fill:black;" font-family="Arial" font-size="16px">user_id</text>
+   <rect width="88" height="20" x="810" y="296" style="fill:none;stroke:black;"/>
+   <text width="88" height="20" x="815" y="310" style="fill:black;" font-family="Arial" font-size="16px">book_id</text>
+   <rect width="88" height="20" x="810" y="316" style="fill:none;stroke:black;"/>
+   <text width="88" height="20" x="815" y="330" style="fill:black;" font-family="Arial" font-size="16px">loan_date</text>
+   <rect width="88" height="20" x="810" y="336" style="fill:none;stroke:black;"/>
+   <text width="88" height="20" x="815" y="350" style="fill:black;" font-family="Arial" font-size="16px">due_date</text>
+   <rect width="88" height="20" x="810" y="356" style="fill:none;stroke:black;"/>
+   <text width="88" height="20" x="815" y="370" style="fill:black;" font-family="Arial" font-size="16px">return_date</text>
+   <rect width="126" height="20" x="234" y="243" style="fill:#007;stroke:black;"/>
+   <text width="126" height="20" x="239" y="257" style="fill:#fff;" font-family="Arial" font-size="16px"> reservations</text>
+   <rect width="126" height="20" x="234" y="263" style="fill:#aea;stroke:black;"/>
+   <text width="126" height="20" x="239" y="277" style="fill:black;" font-family="Arial" font-size="16px">reservation_id</text>
+   <rect width="126" height="20" x="234" y="283" style="fill:none;stroke:black;"/>
+   <text width="126" height="20" x="239" y="297" style="fill:black;" font-family="Arial" font-size="16px">user_id</text>
+   <rect width="126" height="20" x="234" y="303" style="fill:none;stroke:black;"/>
+   <text width="126" height="20" x="239" y="317" style="fill:black;" font-family="Arial" font-size="16px">book_id</text>
+   <rect width="126" height="20" x="234" y="323" style="fill:none;stroke:black;"/>
+   <text width="126" height="20" x="239" y="337" style="fill:black;" font-family="Arial" font-size="16px">reservation_date</text>
+   <rect width="126" height="20" x="234" y="343" style="fill:none;stroke:black;"/>
+   <text width="126" height="20" x="239" y="357" style="fill:black;" font-family="Arial" font-size="16px">status</text>
+   <rect width="82" height="20" x="564" y="117" style="fill:#007;stroke:black;"/>
+   <text width="82" height="20" x="569" y="131" style="fill:#fff;" font-family="Arial" font-size="16px"> roles</text>
+   <rect width="82" height="20" x="564" y="137" style="fill:#aea;stroke:black;"/>
+   <text width="82" height="20" x="569" y="151" style="fill:black;" font-family="Arial" font-size="16px">role_id</text>
+   <rect width="82" height="20" x="564" y="157" style="fill:none;stroke:black;"/>
+   <text width="82" height="20" x="569" y="171" style="fill:black;" font-family="Arial" font-size="16px">role_name</text>
+   <rect width="118" height="20" x="559" y="241" style="fill:#007;stroke:black;"/>
+   <text width="118" height="20" x="564" y="255" style="fill:#fff;" font-family="Arial" font-size="16px"> users</text>
+   <rect width="118" height="20" x="559" y="261" style="fill:#aea;stroke:black;"/>
+   <text width="118" height="20" x="564" y="275" style="fill:black;" font-family="Arial" font-size="16px">user_id</text>
+   <rect width="118" height="20" x="559" y="281" style="fill:none;stroke:black;"/>
+   <text width="118" height="20" x="564" y="295" style="fill:black;" font-family="Arial" font-size="16px">username</text>
+   <rect width="118" height="20" x="559" y="301" style="fill:none;stroke:black;"/>
+   <text width="118" height="20" x="564" y="315" style="fill:black;" font-family="Arial" font-size="16px">email</text>
+   <rect width="118" height="20" x="559" y="321" style="fill:none;stroke:black;"/>
+   <text width="118" height="20" x="564" y="335" style="fill:black;" font-family="Arial" font-size="16px">password_hash</text>
+   <rect width="118" height="20" x="559" y="341" style="fill:none;stroke:black;"/>
+   <text width="118" height="20" x="564" y="355" style="fill:black;" font-family="Arial" font-size="16px">role_id</text>
+</svg>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Library of Larissa</title>
+        <link rel="stylesheet" href="../css/style.css">
+        <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+        <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+        <script src="../js/script.js" defer></script>
+    </head>
+    
+    <body>
+        <header class="site-header">
+            <h1>Welcome to the Library of Larissa</h1>
+
+            <nav class="main-nav">
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#location">Visit Us</a>
+            </nav>
+
+            <div class="dropdown">
+                <button type="button" id="accountButton" class="dropbtn" aria-label="Account menu" aria-expanded="false">
+                    <img src="../pictures/profile-user_7005-outline-512.png" alt="Account" width="32" height="32">
+                </button>
+
+                <div id="myDropdown" class="dropdown-content">
+                    <a href="login.html">Log in</a>
+                    <a href="signup.html">Sign up</a>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <section class="home-content">
+                <div>
+                    <h2>Discover your next favourite book</h2>
+                    <p>Welcome to the Library of Larissa. Explore our collection, discover new books and enjoy the world of reading.</p>
+                </div>
+                
+                <img src="../pictures/dhmotiki.jpg" alt="Bookshelves inside the Municipal Library of Larissa">
+            </section>
+
+            <section id="about" class="page-section">
+                <h2>About Our Library</h2>
+                <p>
+                    The Library of Larissa is located on the first floor of the Hatzigianneio Cultural Centre.
+                    Its collection includes around 40,000 printed items and 2,000 DVDs. It operates as a lending library
+                    and also offers a children's section, a reading room and free internet access.
+                </p>
+            </section>
+
+            <section id="services" class="page-section">
+                <h2>Our Services</h2>
+
+                <div class="services-container">
+                    <div class="service">
+                        <h3>Book Lending</h3>
+                        <p>Readers can borrow books from the library's collection.</p>
+                    </div>
+
+                    <div class="service">
+                        <h3>Children's Section</h3>
+                        <p>A dedicated space for young readers</p>
+                    </div>
+
+                    <div class="service">
+                        <h3>Reading Room</h3>
+                        <p>A comfortable space for reading and studying</p>
+                    </div>
+
+                    <div class="service">
+                        <h3>Internet Access</h3>
+                        <p>Access the internet at the library</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="location" class="page-section">
+                <h2>Find Us</h2>
+
+                <div class="contact-details">
+                    <p><strong>Address: </strong>Roosevelt 59, Larissa, 41222, Greece</p>
+                    <p><strong>Adult Department: </strong><a href="tel:+302410671173">+30 2410 671173</a></p>
+                    <p><strong>Children's Department: </strong><a href="tel:+302410618753">+30 2410 618753</a></p>
+                    <p><strong>Email: </strong><a href="mailto:edimovivlio@larissa.gov.gr">edimovivlio@larissa.gov.gr</a></p>
+                    <p><strong>Opening hours: </strong>Monday 14:00–20:00; Tuesday–Friday 08:00–14:00.</p>
+                </div>
+                <div id="map"></div>
+            </section>
+        </main>
+    </body>
+</html>
